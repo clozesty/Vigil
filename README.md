@@ -155,7 +155,3 @@ filtered by writer priorities.
   to closed files would silently lose records.
 - Timestamps are local time with a GMT offset suffix; the format is
   configurable via `Vigil(default_date_time_format=...)`.
-
-## License
-
-MIT (or your choice — pick one before publishing).
