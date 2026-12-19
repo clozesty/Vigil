@@ -1,2 +1,0 @@
-# Vigil
-Python logging library
